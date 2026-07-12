@@ -62,10 +62,11 @@
 
 | Achievement | Bragging Rights |
 |---|---|
-| 🥇 **Vietnam Olympic AI 2025** | Gold Medal, Top 4 Southern Vietnam, Top 6 nationwide |
-| 🥈 **ICPC Southern Vietnam 2024** | Silver Medal (close but no coconut) |
-| 🥉 **ICPC Vietnam National 2024** | Bronze Medal (hey, podium is podium) |
-| 🏅 **ICPC Asia Regional 2024** | Honorable Mention (participated = won in my heart) |
+| 🥇 **Vietnam Olympic AI 2025 First Round** | Gold Medal (rank 4 Southern Vietnam, rank 6 Vietnam) |
+| 🥇 **Vietnam Olympic AI 2025 Final Round** | Brozen Medal (rank 23 Vietnam) |
+| 🥈 **ICPC Southern Vietnam Contest 2024** | Silver Medal (close but no coconut) |
+| 🥉 **ICPC Vietnam National Contest 2024, 2025** | Honorable Mention |
+| 🏅 **ICPC Asia Regional 2024, 2025** | Honorable Mention (rank 59 Asia, still flexing) |
 
 #### 🏆 Side Quests
 
