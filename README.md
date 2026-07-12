@@ -1,16 +1,16 @@
 <!-- ===== Fancy header with animated icons ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:4facfe,100:00f2fe&height=220&section=header&text=Hi%20I'm%20Andrew%20(Thanh)%20👋&fontSize=42&fontAlignY=40&fontColor=ffffff&animation=twinkling"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:4facfe,100:00f2fe&height=220&section=header&text=I'm%20Andrew%20(Thanh)%20👋&fontSize=42&fontAlignY=40&fontColor=ffffff&animation=twinkling"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Roboto+Mono&size=32&duration=3000&pause=1000&color=667eea&center=true&vCenter=true&width=700&lines=AI+Engineer+%C2%B7+3%2B+years;%F0%9F%8C%9D+Currently+at+Rizlum+Paris%2C+France;%F0%9F%9A%80+Working+on+Vision-Language+Models&bold=true" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Roboto+Mono&size=20&duration=2500&pause=800&color=667eea&center=true&vCenter=true&width=800&lines=AI+Engineer+%C2%B7+3%2B+years+of+questioning+my+life+choices;Professionally+confusing+neural+networks+for+a+living;Vision-Language+Model+whisperer;Self-proclaimed+GPU+torturer;Making+models+overfit+since+2021;Probably+should+go+touch+some+grass+%F0%9F%8C%B1;Part-time+competitive+programmer%2C+full-time+coffee+addict;Helping+AI+see+the+world+one+batch+at+a+time&bold=true" alt="Typing SVG" />
 </div>
 
-<!-- ===== France GIFs & Images ===== -->
+<!-- ===== Random fun GIFs ===== -->
 <div align="center">
-  <img src="https://media.giphy.com/media/3o7aD2saQqX1iu7zy0/giphy.gif" alt="Paris" width="400" height="300" />
-  <img src="https://media.giphy.com/media/l0MYC0LajbaPoEADu/giphy.gif" alt="Eiffel Tower" width="400" height="300" />
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="coding cat" width="250" height="200" />
+  <img src="https://media.giphy.com/media/l0MYC0LajbaPoEADu/giphy.gif" alt="Eiffel Tower" width="350" height="200" />
 </div>
 
 <p align="center">
@@ -25,20 +25,22 @@
 
 ---
 
-## About me
+## 🧬 The Legend (So Far)
 
-- 🎓 I’m an **FPT University graduate**.
-- 🧑‍💻 I’m an **AI Engineer (3+ years)** based in **Paris, France**, currently at **Rizlum**, focusing on **Vision-Language Models (VLMs)**.
-- 🖼️ I previously spent **over a year at FPT Software** building **Computer Vision** solutions on **edge devices** (real-time, resource-constrained inference).
-- 🔬 I love **scientific research** — see my work and reading list on **ResearchGate**.
-- 💡 Interests: **VLMs**, **on-device AI**, **model optimization** (quantization/pruning), **MLOps**, and **end-to-end productization** of AI features.
-- ✉️ Reach me at **ngpthanh15@gmail.com**.
+- 🎓 **FPT University survivor** — graduated with a degree and mild caffeine dependency.
+- 🧑‍💻 ~~AI Engineer~~ **AI ... enthusiast?** 3+ years of tricking computers into seeing things. Based in **Paris, France** — oui oui, baguette, all that.
+- 🖼️ Spent **over a year at FPT Software** yelling at edge devices to run Computer Vision models in real-time. ~~Some of them~~ One of them worked.
+- 🫠 **Current status**: Making Vision-Language Models do tricks for treats. If it talks, sees, and overfits — I've probably tried to break it.
+- 🔬 I do **research** sometimes. Real papers, real citations, real conference. See my **ResearchGate** if you don't believe me.
+- 💡 **Brain rot**: VLMs, on-device AI, model optimization (quantization my beloved ❤️), MLOps, and shoving AI features into production before they're ready.
+- 🎮 **Competitive programming** — because solving problems at 2 AM with instant noodles is a lifestyle, not a hobby.
+- ✉️ Slide into my DMs: **ngpthanh15@gmail.com** (for professional *or* meme exchange purposes).
 
 ---
 
 ## 📊 Stats & Achievements
 
-### 🏆 Codeforces Stats
+### 🏆 Codeforces (Yes, it's a personality trait)
 
 <p align="center">
   <a href="https://codeforces.com/profile/ZeresEngel">
@@ -54,35 +56,38 @@
 
 ---
 
-### 🏅 Achievements
+### 🏅 Trophy Cabinet (Mom would be proud)
 
-#### 🥇 Major Competitions
+#### 🥇 Big Brain Energy
 
-- 🥇 **Vietnam Olympic AI 2025** - Gold Medal, Top 4 (Southern Vietnam, Top 6 Vietnam)
-- 🥈 **ICPC Southern Vietnam Contest 2024** - Silver Medal
-- 🥉 **ICPC Vietnam National Contest 2024** - Bronze Medal
-- 🥉 **ICPC Southern Vietnam** - Bronze - Silver Medal
-- 🏅 **ICPC Asia Regional 2024** - Honorable Mention (Participated)
+| Achievement | Bragging Rights |
+|---|---|
+| 🥇 **Vietnam Olympic AI 2025** | Gold Medal, Top 4 Southern Vietnam, Top 6 nationwide |
+| 🥈 **ICPC Southern Vietnam 2024** | Silver Medal (close but no coconut) |
+| 🥉 **ICPC Vietnam National 2024** | Bronze Medal (hey, podium is podium) |
+| 🏅 **ICPC Asia Regional 2024** | Honorable Mention (participated = won in my heart) |
 
-#### 🏆 Other Competitions & Awards
+#### 🏆 Side Quests
 
-- 🎯 **VNOI Cup 2025** - Ranked Top 35 nationwide in Vietnam Olympiad in Informatics
-- 🥈 **FPT University Olympiad Selection Exam 2024** - 2nd/200+, selected for university's official competitive programming team
-- 🥇 **Constructor Cup (Constructor University, Germany)** - Ranked Top 29 worldwide and Top 1 in Vietnam
-- 🏆 **Meta Hacker Cup - Human Track** - Ranked 927th out of 5,972 participants globally
+| Event | Score |
+|---|---|
+| 🎯 **VNOI Cup 2025** | Top 35 nationwide — Vietnam Olympiad in Informatics |
+| 🔥 **FPT University Olympiad Selection 2024** | **2nd out of 200+** ~~tryhards~~ participants |
+| 🌍 **Constructor Cup (Germany)** | **Top 29 worldwide, Top 1 Vietnam** (flex intended) |
+| ⚡ **Meta Hacker Cup - Human Track** | Ranked 927 / 5,972 globally (top 15.5%, my calculator says) |
 
-#### 📝 Research & Publications
+#### 📝 Actual Smart Person Stuff
 
-- 📄 **ISDS 2023 Conference (Q4)** - First Author of a research paper on optimizing real-time sign language recognition with MediaPipe
+- 📄 **ISDS 2023 Conference** — First Author of a paper on optimizing real-time sign language recognition with MediaPipe. Yes, I have peer-reviewed receipts.
 
-### 📈 Git Contributions
+### 📈 GitHub: Proof of Life
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zeres-Engel&theme=radical&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" alt="Contribution Graph" />
 </p>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tools of the Trade
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -112,13 +117,18 @@
 
 ---
 
-## 🔗 Selected links
+## 🔗 Stalk me here
 
-- GitHub: **[Zeres-Engel](https://github.com/Zeres-Engel)**
-- Research: **[ResearchGate — Thanh Nguyen Phuoc](https://www.researchgate.net/profile/Thanh-Nguyen-Phuoc-2?ev=prf_overview)**
-- Codeforces: **[ZeresEngel](https://codeforces.com/profile/ZeresEngel)**
-- VNOJ: **[AndrewNguyen](https://oj.vnoi.info/user/AndrewNguyen)**
-- LinkedIn: **[profile](https://www.linkedin.com/in/nguyễn-phước-thành)**
+- 🐙 **GitHub**: [Zeres-Engel](https://github.com/Zeres-Engel) — (you are here)
+- 🔬 **ResearchGate**: [Thanh Nguyen Phuoc](https://www.researchgate.net/profile/Thanh-Nguyen-Phuoc-2?ev=prf_overview) — for the ✨academic✨ me
+- ⚔️ **Codeforces**: [ZeresEngel](https://codeforces.com/profile/ZeresEngel) — watch me suffer in real-time
+- 🏛️ **VNOJ**: [AndrewNguyen](https://oj.vnoi.info/user/AndrewNguyen) — competitive programming, Vietnamese style
+- 💼 **LinkedIn**: [profile](https://www.linkedin.com/in/nguyễn-phước-thành) — the "professional version" (yawn)
 
 ---
 
+<p align="center">
+  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300" />
+  <br>
+  <i>"It's not a bug — it's an undocumented feature."</i>
+</p>
