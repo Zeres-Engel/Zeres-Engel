@@ -2,13 +2,7 @@
 <!--               VINGROUP CRIMSON RED HERO BANNER                    -->
 <!-- ================================================================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:150002,25:5A0005,50:9E000B,75:D91A2A,100:FF3B3F&height=240&section=header&text=Andrew%20(Thanh)%20Nguyen%20🔥&fontSize=42&fontAlignY=36&fontColor=ffffff&desc=Senior%20AI%20Engineer%20%40%20VinSmart%20Future%20(Vingroup)&descFontSize=16&descAlignY=60&descAlign=50&animation=twinkling"/>
-</div>
-
-<div align="center">
-  <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2000&pause=700&color=FF334B&center=true&vCenter=true&width=920&lines=Senior+AI+Engineer+%40+VinSmart+Future+(Vingroup)+🔴;Architecting+Mission-Critical+CV+Infrastructure+For+Vingroup;Distributed+8K+Video+Analytics+%C2%B7+Zero-Frame-Drop+Super+GPU+Clusters;Custom+CUDA+Kernels+%C2%B7+TensorRT+INT8+Sorcerer+%C2%B7+Jetson+Edge+Master;ICPC+Asia+Regional+Medalist+%C2%B7+Vietnam+Olympic+AI+Gold+Medalist;Pushing+Edge+Silicon+(Jetson+Orin)%26+H100+Clusters+To+Their+Limits;If+latency+%3E+1ms%2C+I+take+it+as+a+personal+insult+🔥" alt="Typing SVG" />
-  </a>
+  <img src="assets/images/hero-banner.svg" alt="Andrew (Thanh) Nguyen - Senior AI Engineer @ VinSmart Future (Vingroup)" width="100%" />
 </div>
 
 <p align="center">
