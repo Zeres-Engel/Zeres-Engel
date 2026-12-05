@@ -26,7 +26,6 @@
 ## ⚡ The Lore (Who Am I?)
 
 <div align="center">
-  <img src="https://media.giphy.com/media/ule4akeXnUS9q/giphy.gif" width="320" height="200" alt="Cyber Tech GIF" />
   <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="260" height="200" alt="Coding Cat GIF" />
 </div>
 
@@ -104,6 +103,17 @@ struct EngineerStats {
 
 ---
 
+## 🚀 Featured Quests (Side Projects)
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| 🧠 [**InsightNote**](https://github.com/Zeres-Engel/InsightNote) | Multi-notebook **GraphRAG** workspace: ingest documents, chat with grounded answers, explore a live 3D knowledge graph | React · FastAPI · Neo4j · Qdrant · MinerU |
+| 🎙️ [**VoxDynamics**](https://github.com/Zeres-Engel/VoxDynamics) | Real-time **speech emotion recognition**: 97.25% accuracy 1D-CNN, Silero VAD, live WebSocket streaming, Plotly dashboards | PyTorch · FastAPI · PostgreSQL · Docker |
+| 👄 [**ILLUMINUS**](https://github.com/Zeres-Engel/ILLUMINUS) · [demo](http://illuminusw2l.io.vn/) | Real-time AI **lip-sync platform** (Wav2Lip) with GPU acceleration and a WebSocket API | Python · Wav2Lip · CUDA · Docker |
+| ✂️ [**Eco-Design**](https://github.com/Zeres-Engel/Eco-Design) · [demo](http://ecologicaldesign.tech/) | Online SVG editor with **AI nesting** that optimizes material use for laser cutting and CNC | C++ · Web |
+
+---
+
 ## 🏆 Trophy Room & Bragging Rights
 
 <div align="center">
@@ -146,11 +156,11 @@ struct EngineerStats {
 ## 📊 Live Metrics: Proof of Life
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zeres-Engel&theme=radical&hide_border=true&bg_color=0D1117&color=D91A2A&line=FF334B&point=FFFFFF" alt="Contribution Graph" />
+  <img src="https://streak-stats.demolab.com/?user=Zeres-Engel&theme=radical&hide_border=true&background=0D1117&ring=D91A2A&fire=FF334B&currStreakLabel=FF334B" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeres-Engel&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF334B" alt="Top Languages" />
+  <img src="https://ghchart.rshah.org/D91A2A/Zeres-Engel" alt="Contribution Heatmap" />
 </p>
 
 ---
