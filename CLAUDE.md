@@ -14,7 +14,7 @@ It is a single file of HTML and Markdown, arranged in sections separated by `---
 2. "The Lore": bio bullets and GIFs
 3. "Character Build": a Rust-style stats block and a skills table (gaming theme)
 4. Tech stack: shields.io badges grouped by category
-5. "Featured Quests": table of real side projects (InsightNote, VoxDynamics, ILLUMINUS, Eco-Design)
+5. "Featured Quests": 2x2 HTML table of real side projects (InsightNote, VoxDynamics, ILLUMINUS, Eco-Design), each with a demo GIF from `assets/images/demo-*.gif`. Those GIFs are compressed copies (about 520-560px wide, 8-10 fps, under 4 MB each) of the originals in each project repo (14-24 MB). Keep new demo GIFs similarly small, because every profile view downloads them.
 6. "Trophy Room": Codeforces stats card, dynamic rating badges and the Hall of Fame table
 7. Peer-reviewed publications
 8. Live metrics: streak card and contribution heatmap

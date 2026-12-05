@@ -105,12 +105,42 @@ struct EngineerStats {
 
 ## 🚀 Featured Quests (Side Projects)
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| 🧠 [**InsightNote**](https://github.com/Zeres-Engel/InsightNote) | Multi-notebook **GraphRAG** workspace: ingest documents, chat with grounded answers, explore a live 3D knowledge graph | React · FastAPI · Neo4j · Qdrant · MinerU |
-| 🎙️ [**VoxDynamics**](https://github.com/Zeres-Engel/VoxDynamics) | Real-time **speech emotion recognition**: 97.25% accuracy 1D-CNN, Silero VAD, live WebSocket streaming, Plotly dashboards | PyTorch · FastAPI · PostgreSQL · Docker |
-| 👄 [**ILLUMINUS**](https://github.com/Zeres-Engel/ILLUMINUS) · [demo](http://illuminusw2l.io.vn/) | Real-time AI **lip-sync platform** (Wav2Lip) with GPU acceleration and a WebSocket API | Python · Wav2Lip · CUDA · Docker |
-| ✂️ [**Eco-Design**](https://github.com/Zeres-Engel/Eco-Design) · [demo](http://ecologicaldesign.tech/) | Online SVG editor with **AI nesting** that optimizes material use for laser cutting and CNC | C++ · Web |
+<p align="center"><i>Click any demo to open the repo. Every quest below is playable, not just a screenshot. 🎬</i></p>
+
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Zeres-Engel/InsightNote"><img src="assets/images/demo-insightnote.gif" alt="InsightNote demo" width="100%" /></a>
+      <h3>🧠 <a href="https://github.com/Zeres-Engel/InsightNote">InsightNote</a></h3>
+      <sub>Multi-notebook <b>GraphRAG</b> workspace. Ingest documents, chat with grounded answers, explore a live 3D knowledge graph.</sub>
+      <br /><br />
+      <sub><code>React</code> · <code>FastAPI</code> · <code>Neo4j</code> · <code>Qdrant</code> · <code>MinerU</code></sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Zeres-Engel/VoxDynamics"><img src="assets/images/demo-voxdynamics.gif" alt="VoxDynamics demo" width="100%" /></a>
+      <h3>🎙️ <a href="https://github.com/Zeres-Engel/VoxDynamics">VoxDynamics</a></h3>
+      <sub>Real-time <b>speech emotion recognition</b>. 97.25% accuracy 1D-CNN, Silero VAD segmentation, live WebSocket streaming, 5 interactive charts.</sub>
+      <br /><br />
+      <sub><code>TensorFlow</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>Docker</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Zeres-Engel/Eco-Design"><img src="assets/images/demo-ecodesign.gif" alt="Eco-Design nesting demo" width="100%" /></a>
+      <h3>✂️ <a href="https://github.com/Zeres-Engel/Eco-Design">Eco-Design</a></h3>
+      <sub>Online SVG editor with <b>automatic nesting</b> in C++ that squeezes shapes onto material for laser cutting and CNC.</sub>
+      <br /><br />
+      <sub><code>C++</code> · <code>Web</code> · <code>SVG</code></sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Zeres-Engel/ILLUMINUS"><img src="assets/images/demo-illuminus.gif" alt="ILLUMINUS lip-sync demo" height="300" /></a>
+      <h3>👄 <a href="https://github.com/Zeres-Engel/ILLUMINUS">ILLUMINUS</a></h3>
+      <sub>Real-time AI <b>lip-sync platform</b> built on Wav2Lip, with GPU acceleration and a WebSocket API.</sub>
+      <br /><br />
+      <sub><code>PyTorch</code> · <code>CUDA</code> · <code>FastAPI</code> · <code>Docker</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
