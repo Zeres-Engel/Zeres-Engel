@@ -17,62 +17,6 @@
 
 ---
 
-## 🔥 Flagship Quest: FireStadium
-
-<p align="center">
-  <b>Multi-camera sizing, done the hard way.</b><br />
-  An end-to-end, open-source rebuild of the problem I solve at work: <b>keeping a detection model serviceable across a whole fleet of high-resolution cameras.</b><br />
-  <sub>40 cameras × 40 MP × 10 FPS on 7 NVIDIA L4 · DeepStream · TensorRT · CUDA · Kafka</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Zeres-Engel/FireStadium"><img src="assets/images/firestadium-detection.webp" alt="FireStadium: fire and smoke detection on four camera feeds" width="720" /></a>
-  <br />
-  <sub>Four live feeds, fire and smoke boxes with confidence, straight from the core engine.</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Zeres-Engel/FireStadium"><img src="assets/images/firestadium-demo.webp" alt="FireStadium dashboard: camera view, detection timeline, Kafka alerts, evidence" width="720" /></a>
-  <br />
-  <sub>The guard's dashboard: camera → live FIRE/SMOKE tags → detection timeline → Kafka alert → evidence in MinIO.</sub>
-</p>
-
-| 📏 Sizing question | 🧮 Answer |
-| :--- | :--- |
-| **One NVIDIA L4** | **6 cameras × 40 MP × 10 FPS** = 960 tile inferences/s at **70 % GPU**, sustained 25 min |
-| **40 cameras × 40 MP × 10 FPS** | **7 × L4** |
-| **GPU time per 40 MP image** | **11.7 ms** (16 tiles × 0.73 ms, decode included) |
-| **Full HD cameras** | **96 per card**: the same 40 cameras fit on 1 card |
-
-**What makes it work**
-
-- 🧩 **Dynamic tiling (up to 16 tiles):** a 40 MP frame squashed to 640×640 keeps 1 % of its pixels. Overlapping near-square tiles keep **3.5× the pixels**, so small flames stay visible.
-- 🧠 **Separate fire and smoke trackers + HMM:** evidence accumulates over 1-2 s, so a floodlight scoring 0.9 on every frame never alerts while a flickering, spreading flame does.
-- ⚡ **CUDA pixel kernel:** one launch for all boxes, warp-shuffle reductions, bit-identical to its CPU reference.
-- 🛰️ **Kafka as the only bus, MinIO for evidence:** video never crosses the network, and the snapshot is stored *before* the alert is published.
-- 🔁 **Sticky scheduler with failover:** a lost GPU card's cameras move to the survivors, tested end to end.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20" />
-  <img src="https://img.shields.io/badge/CUDA-12.6-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
-  <img src="https://img.shields.io/badge/DeepStream-7.1-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="DeepStream" />
-  <img src="https://img.shields.io/badge/TensorRT-10.3-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="TensorRT" />
-  <img src="https://img.shields.io/badge/Apache_Kafka-KRaft-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
-  <img src="https://img.shields.io/badge/MinIO-S3-C72E49?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO" />
-  <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Zeres-Engel/FireStadium"><b>Repository</b></a> ·
-  <a href="https://github.com/Zeres-Engel/FireStadium/blob/main/docs/SCALING.md">Scaling guide</a> ·
-  <a href="https://github.com/Zeres-Engel/FireStadium/blob/main/docs/demo/l4-sizing.md">L4 sizing</a> ·
-  <a href="https://github.com/Zeres-Engel/FireStadium/blob/main/docs/ARCHITECTURE.md">Architecture</a>
-</p>
-
-> **Honest footnote:** the dashboard demo replays recorded feeds through a simulated core engine; analytics, Kafka, scheduler, MinIO, API and UI are real. The L4 figure is one operating point measured on real hardware, and every other row is scaled linearly from it in tile inferences per second.
-
----
-
 ## ⚡ The Lore (Who Am I?)
 
 <div align="center">
@@ -81,6 +25,7 @@
 
 - 🔴 **Day Job @ VinSmart Future (Vingroup Ecosystem)**: Senior AI Engineer architecting and deploying mission-critical, ultra-low-latency **Computer Vision Infrastructure** powering flagship applications across the **Vingroup ecosystem**. When the server handles $100+$ concurrent 8K camera streams, dropping frames is simply not an option.
 - 🔌 **The Silicon Whisperer (Edge & Super GPU Servers)**: Specializing in pushing compute limits across the spectrum — from $15\text{W}$ power-constrained **NVIDIA Jetson (AGX Orin / Xavier / Nano)** up to enterprise **H100 / A100 GPU server clusters**. My secret weapon? **Zero-Copy memory architectures**, **DeepStream**, and **TensorRT INT8 / FP16 quantization**.
+- 🎯 **Detection Transformer Specialist**: Fluent in the modern real-time detector families, **RT-DETR v1 & v2, RF-DETR, D-FINE and DEIMv2**: picking the right one for the latency budget, fine-tuning it, and shipping it through **TensorRT** onto Jetson or L4 / H100 servers.
 - ⚡ **Hand-Crafted CUDA Over High-Level Fluff**: When standard frameworks lag, I dive into hand-tuned **CUDA kernels (Warp Shuffles, Tensor Cores / WMMA)** and low-overhead **C++20 inference engines** to squeeze every last theoretical TFLOPS out of the silicon.
 - 🧠 **GenAI & Multimodal Side-Quests**: Beyond real-time video analytics, I design high-throughput **Multimodal OCR pipelines** and fine-tune domain-specific **LLMs / VLMs (LLaMA 3, Qwen 2.5, CLIP)** with LoRA / PEFT for intelligent document and data extraction.
 - 🎮 **Competitive Programming in the DNA**: ICPC Asia Regional medalist, Vietnam Olympic AI Gold medalist, Codeforces grinder. Turning algorithmic mastery into bulletproof, zero-allocation production systems.
@@ -95,6 +40,7 @@ struct EngineerStats {
     affiliation   : "VinSmart Future · Vingroup Corporation 🔴",
     class         : "Edge Silicon Sorcerer & Distributed Vision Archmage",
     signature_move: "Custom CUDA Warp Reduction & Zero-Copy Inference",
+    detector_deck : "RT-DETR v1/v2 · RF-DETR · D-FINE · DEIMv2",
     favorite_spell: "__syncthreads() && cudaMemcpyAsync()",
     kryptonite    : "Unoptimized Python loops inside real-time pipelines",
 }
@@ -104,6 +50,7 @@ struct EngineerStats {
 | :--- | :---: | :--- |
 | ⚡ **CUDA & Hardware Acceleration** | `MAX` | Writes custom warp-level reduction kernels without looking at docs |
 | 🔌 **Edge Silicon Mastery (Jetson)** | `Lv. 99` | Forces heavy vision models to run at 60+ FPS on 15W power budgets |
+| 🎯 **Real-Time Detection Transformers** | `Lv. 96` | Fine-tunes RT-DETR, RF-DETR, D-FINE and DEIMv2, then squeezes them through TensorRT |
 | 🎥 **8K Multi-Stream Ingestion** | `Lv. 95` | Zero-copy NVDEC decoding for 100+ concurrent high-res camera streams |
 | 🧠 **Generative AI & Multimodal OCR**| `Lv. 90` | Turns chaotic unconstrained documents into clean structured data |
 | 🏆 **Algorithmic Problem Solving** | `Master` | ICPC Asia Medalist · Solves NP-hard problems while sipping coffee |
@@ -137,6 +84,15 @@ struct EngineerStats {
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
+### 🎯 Real-Time Detectors (NMS-free Transformers)
+<p align="center">
+  <img src="https://img.shields.io/badge/RT--DETR_v1-FF334B?style=for-the-badge" alt="RT-DETR v1" />
+  <img src="https://img.shields.io/badge/RT--DETR_v2-D91A2A?style=for-the-badge" alt="RT-DETR v2" />
+  <img src="https://img.shields.io/badge/RF--DETR-9E000B?style=for-the-badge" alt="RF-DETR" />
+  <img src="https://img.shields.io/badge/D--FINE-FF3B3F?style=for-the-badge" alt="D-FINE" />
+  <img src="https://img.shields.io/badge/DEIMv2-C2101E?style=for-the-badge" alt="DEIMv2" />
+</p>
+
 ### 🔬 Deep Learning, Vision & GenAI
 <p align="center">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
@@ -153,44 +109,79 @@ struct EngineerStats {
 
 ---
 
-## 🚀 Side Quests (More Projects)
+## 🎯 Detector Arsenal
 
-<p align="center"><i>Click any demo to open the repo. Every quest below is playable, not just a screenshot. 🎬</i></p>
+| Detector | Signature idea |
+| :--- | :--- |
+| **RT-DETR v1** | The first real-time end-to-end DETR: a hybrid encoder plus IoU-aware query selection, and **no NMS**, so latency stays predictable in TensorRT |
+| **RT-DETR v2** | v1 plus a bag of freebies: per-scale sampling points in deformable attention and an optional discrete sampling operator that makes deployment easier |
+| **RF-DETR** | Roboflow's real-time DETR on a **DINOv2** backbone, tuned across accuracy-latency trade-offs, and strong when fine-tuned on small custom datasets |
+| **D-FINE** | Redefines box regression as **Fine-grained Distribution Refinement**, with self-distillation for sharp localization |
+| **DEIMv2** | The DEIM matching recipe on top of D-FINE, now with **DINOv3** features, scaling from ultra-light to extra-large variants |
+
+<p align="center"><sub>My go-to question is never "which model is best" but "which one fits this latency budget, resolution and hardware". 🎛️</sub></p>
+
+---
+
+## 🚀 Quests & Projects
+
+<p align="center"><i>Click any demo to open the repo. 🎬</i></p>
 
 <table align="center">
   <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Zeres-Engel/FireStadium"><img src="assets/images/firestadium-detection.webp" alt="FireStadium fire and smoke detection on four camera feeds" width="100%" /></a>
+      <h3>🔥 <a href="https://github.com/Zeres-Engel/FireStadium">FireStadium</a></h3>
+      <sub>Scaling a detection model across a fleet of 40 MP cameras: dynamic tiling, CUDA analytics, Kafka and MinIO. Sizing: <b>40 cameras × 40 MP × 10 FPS on 7 NVIDIA L4</b>. <i>Inspired by my multi-camera work at Vingroup.</i></sub>
+      <br /><br />
+      <sub>🎓 <b>Knowledge on display:</b> multi-camera sizing, TensorRT detector serving, GPU pipelines, event-driven systems</sub>
+      <br /><br />
+      <sub><code>C++20</code> · <code>CUDA</code> · <code>DeepStream</code> · <code>TensorRT</code> · <code>D-FINE</code> · <code>Kafka</code></sub>
+    </td>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/Zeres-Engel/InsightNote"><img src="assets/images/demo-insightnote.gif" alt="InsightNote demo" width="100%" /></a>
       <h3>🧠 <a href="https://github.com/Zeres-Engel/InsightNote">InsightNote</a></h3>
       <sub>Multi-notebook <b>GraphRAG</b> workspace. Ingest documents, chat with grounded answers, explore a live 3D knowledge graph.</sub>
       <br /><br />
+      <sub>🎓 <b>Knowledge on display:</b> RAG architecture, knowledge graphs, vector search, document parsing</sub>
+      <br /><br />
       <sub><code>React</code> · <code>FastAPI</code> · <code>Neo4j</code> · <code>Qdrant</code> · <code>MinerU</code></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/Zeres-Engel/VoxDynamics"><img src="assets/images/demo-voxdynamics.gif" alt="VoxDynamics demo" width="100%" /></a>
       <h3>🎙️ <a href="https://github.com/Zeres-Engel/VoxDynamics">VoxDynamics</a></h3>
       <sub>Real-time <b>speech emotion recognition</b>. 97.25% accuracy 1D-CNN, Silero VAD segmentation, live WebSocket streaming, 5 interactive charts.</sub>
       <br /><br />
+      <sub>🎓 <b>Knowledge on display:</b> audio ML, voice-activity detection, streaming inference, data visualization</sub>
+      <br /><br />
       <sub><code>TensorFlow</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>Docker</code></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/Zeres-Engel/Eco-Design"><img src="assets/images/demo-ecodesign.gif" alt="Eco-Design nesting demo" width="100%" /></a>
       <h3>✂️ <a href="https://github.com/Zeres-Engel/Eco-Design">Eco-Design</a></h3>
       <sub>Online SVG editor with <b>automatic nesting</b> in C++ that squeezes shapes onto material for laser cutting and CNC.</sub>
       <br /><br />
+      <sub>🎓 <b>Knowledge on display:</b> computational geometry, 2D packing (the NP-hard kind), C++ performance</sub>
+      <br /><br />
       <sub><code>C++</code> · <code>Web</code> · <code>SVG</code></sub>
     </td>
-    <td align="center" valign="top" width="50%">
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
       <a href="https://github.com/Zeres-Engel/ILLUMINUS"><img src="assets/images/demo-illuminus.gif" alt="ILLUMINUS lip-sync demo" height="300" /></a>
       <h3>👄 <a href="https://github.com/Zeres-Engel/ILLUMINUS">ILLUMINUS</a></h3>
       <sub>Real-time AI <b>lip-sync platform</b> built on Wav2Lip, with GPU acceleration and a WebSocket API.</sub>
+      <br /><br />
+      <sub>🎓 <b>Knowledge on display:</b> generative video models, GPU inference serving, real-time streaming APIs</sub>
       <br /><br />
       <sub><code>PyTorch</code> · <code>CUDA</code> · <code>FastAPI</code> · <code>Docker</code></sub>
     </td>
   </tr>
 </table>
+
+<p align="center"><sub>FireStadium footnote: its dashboard demo replays recorded feeds through a simulated core engine, and the L4 figure is one measured operating point scaled linearly to other configurations.</sub></p>
 
 ---
 
