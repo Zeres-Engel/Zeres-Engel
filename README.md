@@ -17,6 +17,62 @@
 
 ---
 
+## 🔥 Flagship Quest: FireStadium
+
+<p align="center">
+  <b>Multi-camera sizing, done the hard way.</b><br />
+  An end-to-end, open-source rebuild of the problem I solve at work: <b>keeping a detection model serviceable across a whole fleet of high-resolution cameras.</b><br />
+  <sub>40 cameras × 40 MP × 10 FPS on 7 NVIDIA L4 · DeepStream · TensorRT · CUDA · Kafka</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Zeres-Engel/FireStadium"><img src="assets/images/firestadium-detection.webp" alt="FireStadium: fire and smoke detection on four camera feeds" width="720" /></a>
+  <br />
+  <sub>Four live feeds, fire and smoke boxes with confidence, straight from the core engine.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Zeres-Engel/FireStadium"><img src="assets/images/firestadium-demo.webp" alt="FireStadium dashboard: camera view, detection timeline, Kafka alerts, evidence" width="720" /></a>
+  <br />
+  <sub>The guard's dashboard: camera → live FIRE/SMOKE tags → detection timeline → Kafka alert → evidence in MinIO.</sub>
+</p>
+
+| 📏 Sizing question | 🧮 Answer |
+| :--- | :--- |
+| **One NVIDIA L4** | **6 cameras × 40 MP × 10 FPS** = 960 tile inferences/s at **70 % GPU**, sustained 25 min |
+| **40 cameras × 40 MP × 10 FPS** | **7 × L4** |
+| **GPU time per 40 MP image** | **11.7 ms** (16 tiles × 0.73 ms, decode included) |
+| **Full HD cameras** | **96 per card**: the same 40 cameras fit on 1 card |
+
+**What makes it work**
+
+- 🧩 **Dynamic tiling (up to 16 tiles):** a 40 MP frame squashed to 640×640 keeps 1 % of its pixels. Overlapping near-square tiles keep **3.5× the pixels**, so small flames stay visible.
+- 🧠 **Separate fire and smoke trackers + HMM:** evidence accumulates over 1-2 s, so a floodlight scoring 0.9 on every frame never alerts while a flickering, spreading flame does.
+- ⚡ **CUDA pixel kernel:** one launch for all boxes, warp-shuffle reductions, bit-identical to its CPU reference.
+- 🛰️ **Kafka as the only bus, MinIO for evidence:** video never crosses the network, and the snapshot is stored *before* the alert is published.
+- 🔁 **Sticky scheduler with failover:** a lost GPU card's cameras move to the survivors, tested end to end.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20" />
+  <img src="https://img.shields.io/badge/CUDA-12.6-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
+  <img src="https://img.shields.io/badge/DeepStream-7.1-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="DeepStream" />
+  <img src="https://img.shields.io/badge/TensorRT-10.3-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="TensorRT" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-KRaft-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
+  <img src="https://img.shields.io/badge/MinIO-S3-C72E49?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO" />
+  <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Zeres-Engel/FireStadium"><b>Repository</b></a> ·
+  <a href="https://github.com/Zeres-Engel/FireStadium/blob/main/docs/SCALING.md">Scaling guide</a> ·
+  <a href="https://github.com/Zeres-Engel/FireStadium/blob/main/docs/demo/l4-sizing.md">L4 sizing</a> ·
+  <a href="https://github.com/Zeres-Engel/FireStadium/blob/main/docs/ARCHITECTURE.md">Architecture</a>
+</p>
+
+> **Honest footnote:** the dashboard demo replays recorded feeds through a simulated core engine; analytics, Kafka, scheduler, MinIO, API and UI are real. The L4 figure is one operating point measured on real hardware, and every other row is scaled linearly from it in tile inferences per second.
+
+---
+
 ## ⚡ The Lore (Who Am I?)
 
 <div align="center">
@@ -97,7 +153,7 @@ struct EngineerStats {
 
 ---
 
-## 🚀 Featured Quests (Side Projects)
+## 🚀 Side Quests (More Projects)
 
 <p align="center"><i>Click any demo to open the repo. Every quest below is playable, not just a screenshot. 🎬</i></p>
 
